@@ -1,0 +1,18 @@
+# RakshaNet — AI-Powered Cyber Fraud Shield
+> Official web portal: https://bhvsy.github.io/RakshaNet/
+> Creator: Bhavishya Parjapati (Bhvsy) — https://bhvsy.github.io/
+> Domain: Government of Haryana Ideathon 2026 (Digital Technology & Cyber Security)
+
+## Overview
+RakshaNet is a free, native Kotlin Android application engineered by Bhavishya Parjapati to stop digital payment and phishing scams before money leaves a citizen's account.
+
+## Core Modules
+- **AI Scam Check**: Multimodal Gemini API analysis for SMS, WhatsApp messages, links, UPI IDs, and screenshots with a 0–100 risk score.
+- **Safe Payment Shield**: Evaluates UPI transfers, flags suspicious refund handles, and triggers a cooling-off timer.
+- **Gov Portal Trust Engine**: Verifies authentic `.gov.in` and `.nic.in` domains and blocks cloned government portals.
+- **Family Guardian Shield**: Alerts trusted family members when a senior citizen encounters a high-risk scam.
+- **1930 Golden Hour Shield**: Step-by-step bank freeze protocol, one-tap 1930 helpline dialer, and formatted evidence report within the first 60 minutes.
+- **Bhvsy AI Companion**: 24x7 in-app cybersecurity assistant speaking English, Hindi, and Haryanvi with voice readout and Elder Mode.
+
+## Direct Download
+- Android APK: https://github.com/Bhvsy/RakshaNet/raw/2bb6e94c3cc3a0794ef3b3c3ba53b566051ac019/RakshaNet.apk
